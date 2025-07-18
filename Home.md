@@ -1,2 +1,2 @@
-![](https://github.com/user-attachments/assets/5d6c3a26-46ee-4c92-89bf-dbe78bc39af0)
 # MusicMate
+![](https://github.com/user-attachments/assets/5d6c3a26-46ee-4c92-89bf-dbe78bc39af0)
