@@ -1,3 +1,3 @@
 ## 🎵
 - [아이디어기획](https://github.com/yoon5450/MusicMate/wiki/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EA%B8%B0%ED%9A%8D)
-- [개발규칙]()
+- [개발규칙](https://github.com/yoon5450/MusicMate/wiki/%EA%B0%9C%EB%B0%9C%EA%B7%9C%EC%B9%99)
