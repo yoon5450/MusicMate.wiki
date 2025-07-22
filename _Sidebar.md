@@ -4,4 +4,4 @@
 - [개발규칙](https://github.com/yoon5450/MusicMate/wiki/%EA%B0%9C%EB%B0%9C%EA%B7%9C%EC%B9%99)
 ---
 ## 멘토링
-- [1차멘토링(7/22)]()
+- [1차멘토링(7/22)](https://github.com/yoon5450/MusicMate/wiki/1%EC%B0%A8%EB%A9%98%ED%86%A0%EB%A7%81(7%EC%9B%9422%EC%9D%BC))
