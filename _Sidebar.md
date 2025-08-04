@@ -6,3 +6,4 @@
 ## 멘토링
 - [1차멘토링(7/22)](https://github.com/yoon5450/MusicMate/wiki/1%EC%B0%A8%EB%A9%98%ED%86%A0%EB%A7%81(7%EC%9B%9422%EC%9D%BC))
 - [2차멘토링(8/2)](https://github.com/yoon5450/MusicMate/wiki/2%EC%B0%A8%EB%A9%98%ED%86%A0%EB%A7%81(8%EC%9B%942%EC%9D%BC))
+- [3차멘토링(8/4)](https://github.com/yoon5450/MusicMate/wiki/3%EC%B0%A8%EB%A9%98%ED%86%A0%EB%A7%81(8%EC%9B%944%EC%9D%BC))
